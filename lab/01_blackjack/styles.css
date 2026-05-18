@@ -1,0 +1,23 @@
+.header {
+    text-align: center;
+    background-color: #000;
+    color: white;
+    padding: 20px;
+    font-size: 25px;
+}
+
+html, body {
+    background-color: #2f4f30;
+    color: white;
+}
+
+img {
+    width: 150px;
+    position: relative;
+    left: 100px;
+    margin-left: -75px;
+}
+
+#computadora, #jugador {
+    height: 300px;
+}

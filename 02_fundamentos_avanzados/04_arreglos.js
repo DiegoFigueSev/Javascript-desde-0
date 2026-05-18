@@ -73,3 +73,8 @@ let eliminados = games.splice(2, 2)
 
 console.log({...games})
 console.log({eliminados})
+
+
+console.log('------------------------------MI PRO TIP')
+
+console.log('Mario' in games)

@@ -5,16 +5,19 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="2fab56a9-e4bb-4e49-820a-76f2ca064c1e" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/01_fundamentos/01_variables_y_comentarios.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/02_fundamentos_avanzados/01_tipos_de_datos_primitivos.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/02_fundamentos_avanzados/02_vista_general_a_los_datos_primitivos.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/02_fundamentos_avanzados/03_nombre_de_variables.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/02_fundamentos_avanzados/04_arreglos.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/02_fundamentos_avanzados/05_objetos_literales.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/02_fundamentos_avanzados/06_funciones.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hello_world.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/package.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/betterCommentsSettings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/03_ciclos_y_estructuras_de_control/01_spread_y_asignaciones_en_memoria.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/03_ciclos_y_estructuras_de_control/02_if_else.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/03_ciclos_y_estructuras_de_control/03_logica_booleana.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/03_ciclos_y_estructuras_de_control/04_ternarios.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/03_ciclos_y_estructuras_de_control/05_while_do_while.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/03_ciclos_y_estructuras_de_control/06_for_in_for_of.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lab/01_blackjack/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lab/01_blackjack/js/index.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lab/01_blackjack/js/underscore-min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lab/01_blackjack/styles.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/02_fundamentos_avanzados/04_arreglos.js" beforeDir="false" afterPath="$PROJECT_DIR$/02_fundamentos_avanzados/04_arreglos.js" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -24,6 +27,8 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
+        <option value="HTML File" />
+        <option value="CSS File" />
         <option value="JavaScript File" />
       </list>
     </option>
@@ -31,10 +36,10 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 0,
-  "fromUser": false
-}]]></component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 0,
+  &quot;fromUser&quot;: false
+}</component>
   <component name="ProjectId" id="3Dn4b7boP98KeEoPUPkFXPEdZuq" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
@@ -42,25 +47,35 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "DefaultHtmlFileTemplate": "HTML File",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
     "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
     "git-widget-placeholder": "master",
     "javascript.preferred.runtime.type.id": "node",
     "junie.onboarding.icon.badge.shown": "true",
+    "list.type.of.created.stylesheet": "CSS",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "preferences.pluginManager",
     "to.speed.mode.migration.done": "true",
     "vue.rearranger.settings.migration": "true"
   }
 }]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/lab/01_blackjack/js" />
+      <recent name="$PROJECT_DIR$/lab/01_blackjack/assets" />
+    </key>
+  </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -75,7 +90,9 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1778904569265</updated>
-      <workItem from="1778904570180" duration="6781000" />
+      <workItem from="1778904570180" duration="10195000" />
+      <workItem from="1778940161440" duration="629000" />
+      <workItem from="1778940804650" duration="8602000" />
     </task>
     <servers />
   </component>
