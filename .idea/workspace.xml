@@ -5,11 +5,11 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="2fab56a9-e4bb-4e49-820a-76f2ca064c1e" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/codewars/find_the_odd.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/codewars/list_filtering.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/codewars/who_like_it.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/codewars/your_order_please.js" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/02_fundamentos_avanzados/04_arreglos.js" beforeDir="false" afterPath="$PROJECT_DIR$/02_fundamentos_avanzados/04_arreglos.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lab/01_blackjack/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/lab/01_blackjack/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lab/01_blackjack/js/index.js" beforeDir="false" afterPath="$PROJECT_DIR$/lab/01_blackjack/js/index.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lab/01_blackjack/styles.css" beforeDir="false" afterPath="$PROJECT_DIR$/lab/01_blackjack/styles.css" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -84,7 +84,7 @@
       <updated>1778904569265</updated>
       <workItem from="1778904570180" duration="10195000" />
       <workItem from="1778940161440" duration="629000" />
-      <workItem from="1778940804650" duration="19925000" />
+      <workItem from="1778940804650" duration="29824000" />
     </task>
     <servers />
   </component>

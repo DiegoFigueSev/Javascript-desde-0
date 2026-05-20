@@ -78,3 +78,5 @@ console.log({eliminados})
 console.log('------------------------------MI PRO TIP')
 
 console.log('Mario' in games)
+
+console.log(1 in [1,2,3,4,5])
